@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Welcome - Recipe Recommendation System</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- === NEW HEADER START === -->
+    <header>
+        <div class="header-content">
+            <a href="index.html" class="logo-link">
+                <svg class="logo" width="40" height="40" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M12 2C6.48 2 2 6.48 2 12C2 17.52 6.48 22 12 22C17.52 22 22 17.52 22 12C22 6.48 17.52 2 12 2ZM16.29 16.29C15.9 16.68 15.27 16.68 14.88 16.29L12 13.41L9.12 16.29C8.73 16.68 8.1 16.68 7.71 16.29C7.32 15.9 7.32 15.27 7.71 14.88L10.59 12L7.71 9.12C7.32 8.73 7.32 8.1 7.71 7.71C8.1 7.32 8.73 7.32 9.12 7.71L12 10.59L14.88 7.71C15.27 7.32 15.9 7.32 16.29 7.71C16.68 8.1 16.68 8.73 16.29 9.12L13.41 12L16.29 14.88C16.68 15.27 16.68 15.9 16.29 16.29Z" fill="#28a745"/></svg>
+                <span>RecipeWise</span>
+            </a>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="recipes.html">All Recipes</a></li>
+                    <li><a href="nutrition.html">My Goals</a></li>
+                </ul>
+            </nav>
+            <div class="profile-icon-container">
+                <a href="profile.html" class="profile-icon" id="profileIcon">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 3c1.66 0 3 1.34 3 3s-1.34 3-3 3-3-1.34-3-3 1.34-3 3-3zm0 14.2c-2.5 0-4.71-1.28-6-3.22.03-1.99 4-3.08 6-3.08 1.99 0 5.97 1.09 6 3.08-1.29 1.94-3.5 3.22-6 3.22z"/>
+                    </svg>
+                </a>
+            </div>
+            <button class="menu-toggle" aria-label="Toggle navigation menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+    <!-- === NEW HEADER END === -->
+
+    <div class="landing-container">
+        <div class="overlay"></div>
+        <div class="centered-content">
+            <h1>Welcome to Recipe Recommendation System</h1>
+            <form class="login-form">
+                <input type="email" placeholder="Enter your email" required>
+                <input type="password" placeholder="Enter your password" required>
+                <button type="submit" class="btn btn-primary">Login</button>
+            </form>
+            <div class="browse-section">
+                <p>Or, if you just want to look around...</p>
+                <a href="recipes.html" class="btn btn-secondary">Browse All Recipes</a>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
+
